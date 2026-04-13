@@ -1,0 +1,12 @@
+id: QmXLwz2MM6n79d6dGnSvgia8AwLC6N8oNakbxtXV5GJYg6
+description: ""
+tags: []
+domains:
+    - GeneratedDomain
+source:
+    paths:
+        - /
+    branch: main
+    github:
+        id: 1209299279
+        fullname: f-krs/tb_Afalcoinformatique
